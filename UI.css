@@ -1,0 +1,170 @@
+@font-face {
+  font-family: "orbitron";
+  src: url("./Orbitron-VariableFont_wght.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  font-family: "orbitron", serif;
+  font-size: 1.5em;
+  /* color: aliceblue; */
+}
+button {
+  font-family: "orbitron", serif;
+}
+/* ------------------------------------------------------------- */
+/* ------------------------------------------------------------- */
+/* ------------------------------------------------------------- */
+/* ------------------------------------------------------------- */
+/* ------------------------------------------------------------- */
+/* Base styles */
+body {
+  background-color: #0e0e1c;
+  color: #e0e0ff;
+  font-family: "Orbitron", sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+}
+
+/* Buttons */
+button {
+  background: linear-gradient(135deg, #1f1f3a, #3a3a6f);
+  border: 2px solid #00f0ff;
+  color: #00f0ff;
+  padding: 0.75rem 1.5rem;
+  margin: 0.5rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  /* background-color: #00f0ff; */
+  color: #ffde00;
+  box-shadow: 0 0 10px #00f0ff;
+}
+
+/* Settings container */
+#settingsDiv {
+  background-color: #1a1a2e;
+  border: 2px solid #00f0ff;
+  border-radius: 12px;
+  padding: 1rem;
+  margin: 1rem 0;
+  width: 80%;
+  max-width: 500px;
+}
+
+/* Wave type radio buttons */
+#wavetypes-div {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 1rem;
+  flex-direction: column;
+}
+
+.radio-btn-wavetype {
+  accent-color: #00f0ff;
+  margin-right: 0.5rem;
+}
+
+label {
+  color: #00f0ff;
+  font-weight: bold;
+  margin-right: 1rem;
+}
+
+/* Slider */
+#bpmSlider {
+  width: 80%;
+  max-width: 400px;
+  margin: 1rem 0;
+  accent-color: #00f0ff;
+}
+
+#bpmDisplay {
+  font-size: 1.2rem;
+  color: #00f0ff;
+  margin-bottom: 1rem;
+}
+
+/* Frequency input */
+#frequency-input {
+  background-color: #1f1f3a;
+  border: 2px solid #00f0ff;
+  color: #00f0ff;
+  padding: 0.5rem;
+  border-radius: 8px;
+  width: 150px;
+  margin-top: 0.5rem;
+}
+
+#range-and-freq-div {
+  display: flex;
+  align-items: center;
+}
+
+#range-div-holder {
+  display: flex;
+  width: 7em;
+  flex-direction: column;
+  align-items: center;
+}
+
+#freq-div-holder {
+  display: flex;
+  width: 12em;
+  flex-direction: column;
+  align-items: center;
+}
+
+#settings-title {
+  color: #00f0ff;
+  margin-bottom: 1em;
+  border-bottom: 2px solid #00f0ff;
+}
+
+#line-holder {
+  width: 70%;
+  height: 0.1em;
+  background-color: #00f0ff;
+  margin-bottom: 0.5em;
+}
+
+.button-selected {
+  background: #ff6c00;
+}
+
+#sine-chk-div.button-selected > label {
+  color: #000000;
+}
+#square-chk-div.button-selected > label {
+  color: #000000;
+}
+#triangle-chk-div.button-selected > label {
+  color: #000000;
+}
+#sawtooth-chk-div.button-selected > label {
+  color: #000000;
+}
+#startButton.button-selected {
+  color: #000000;
+}
+#stopButton.button-selected {
+  color: #000000;
+}
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+  #settingsDiv {
+    width: 95%;
+  }
+
+  button {
+    width: 100%;
+  }
+}

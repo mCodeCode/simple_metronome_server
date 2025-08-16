@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>Socket.IO server metronome</title>
+    <link rel="stylesheet" href="./UI.css" />
+  </head>
+  <body>
+    <!--  -->
+    <div id="settings-title">SETTINGS</div>
+    <div id="range-and-freq-div">
+      <div id="range-div-holder">
+        <input type="range" id="bpmSlider" min="40" max="240" value="120" />
+        <!-- <span id="bpmDisplay">120 BPM</span> -->
+        <label id="bpmDisplay" for="bpmSlider">120 BPM</label>
+      </div>
+      <div id="freq-div-holder">
+        <label for="frequency-input">Frequency Input</label>
+        <input type="number" id="frequency-input" />
+      </div>
+    </div>
+    <!--  -->
+    <div id="settingsDiv">
+      <div id="wavetypes-div">
+        <div id="sine-chk-div">
+          <input
+            type="radio"
+            class="radio-btn-wavetype"
+            id="sine_chk"
+            value="sine"
+            checked
+          />
+          <label for="sine_chk">Sine</label>
+        </div>
+        <div id="square-chk-div">
+          <input
+            type="radio"
+            class="radio-btn-wavetype"
+            id="square_chk"
+            value="square"
+          />
+          <label for="square_chk">Square</label>
+        </div>
+        <div id="sawtooth-chk-div">
+          <input
+            type="radio"
+            class="radio-btn-wavetype"
+            id="sawtooth_chk"
+            value="sawtooth"
+          />
+          <label for="sawtooth_chk">Sawtooth</label>
+        </div>
+        <div id="triangle-chk-div">
+          <input
+            type="radio"
+            class="radio-btn-wavetype"
+            id="triangle_chk"
+            value="triangle"
+          />
+          <label for="triangle_chk">Triangle</label>
+        </div>
+      </div>
+    </div>
+    <!--  -->
+    <div id="line-holder"></div>
+    <!--  -->
+    <button id="startButton">Start</button>
+    <button id="stopButton">Stop Metronome</button>
+  </body>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="./socketLogic.js"></script>
+</html>
